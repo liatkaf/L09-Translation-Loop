@@ -1,0 +1,18 @@
+{
+  "metrics": {
+    "levenshtein_sim": 0.759493670886076,
+    "cosine_sim": 0.6845157146453857,
+    "cosine_dist": 0.31548428535461426
+  },
+  "judge": {
+    "score": 1,
+    "meaning_preserved": false,
+    "names_ok": false,
+    "numbers_ok": true,
+    "negation_ok": false,
+    "invented": true,
+    "cosine_sim": 0.6845157146453857,
+    "levenshtein_sim": 0.759493670886076,
+    "reason": "Dr. Cohen became Dr. Kahn, non-approval was reversed to approval, and causation became concession. The year 2025 was preserved."
+  }
+}
